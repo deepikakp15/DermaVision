@@ -1,0 +1,43 @@
+.env
+.env.*
+!.env.example
+# Large datasets
+data/
+dataset copy/
+datasets/
+raw_data/
+processed_data/
+
+# Training outputs
+runs/
+checkpoints/
+wandb/
+
+# Python cache and environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Personal/test images
+ppl_pics/
+
+# Backup files
+*.bak
+*.bak-*
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log

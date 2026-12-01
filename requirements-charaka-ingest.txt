@@ -1,0 +1,3 @@
+# Local PDF text extraction and page rendering. OCR additionally requires the
+# Tesseract executable plus language data installed through the OS package manager.
+PyMuPDF>=1.24,<2

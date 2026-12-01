@@ -1,0 +1,14 @@
+-r requirements.txt
+
+# ghif/DECA_pt-apple documents Python 3.13 and this MPS-compatible stack.
+numpy==2.3.5
+scipy==1.17.0
+scikit-image==0.26.0
+PyYAML==6.0.3
+torch==2.10.0
+torchvision==0.25.0
+mediapipe==1.1.1
+yacs==0.1.8
+kornia==0.8.2
+ninja==1.13.0
+tqdm

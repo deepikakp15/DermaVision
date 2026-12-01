@@ -1,0 +1,3 @@
+# Optional local sentence embeddings for the curator-reviewed recommendation corpus.
+# Ollama is optional and is installed separately as a local application.
+sentence-transformers>=3.0,<6

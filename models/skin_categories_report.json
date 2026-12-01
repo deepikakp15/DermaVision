@@ -1,0 +1,644 @@
+{
+  "task": "single-label image category classification",
+  "labels": [
+    "Redness",
+    "dark spots",
+    "inflammatory acne",
+    "non inflammatory acne black heads",
+    "non inflammatory acne white heads",
+    "pigmentation",
+    "pores",
+    "wrinkles"
+  ],
+  "split_seed": 20261015,
+  "split_policy": "70/15/15 grouped by normalized source filename within each class; exact duplicates removed",
+  "counts_by_class": {
+    "Redness": {
+      "train": 411,
+      "validation": 89,
+      "test": 89
+    },
+    "dark spots": {
+      "train": 393,
+      "validation": 85,
+      "test": 85
+    },
+    "inflammatory acne": {
+      "train": 363,
+      "validation": 152,
+      "test": 70
+    },
+    "non inflammatory acne black heads": {
+      "train": 215,
+      "validation": 46,
+      "test": 46
+    },
+    "non inflammatory acne white heads": {
+      "train": 205,
+      "validation": 44,
+      "test": 46
+    },
+    "pigmentation": {
+      "train": 416,
+      "validation": 89,
+      "test": 93
+    },
+    "pores": {
+      "train": 411,
+      "validation": 89,
+      "test": 92
+    },
+    "wrinkles": {
+      "train": 402,
+      "validation": 87,
+      "test": 88
+    }
+  },
+  "metrics": {
+    "validation": {
+      "samples": 681,
+      "loss": 1.1783,
+      "accuracy": 0.5991,
+      "macro_f1": 0.5489,
+      "per_class": {
+        "Redness": {
+          "support": 89,
+          "precision": 0.918,
+          "recall": 0.6292,
+          "f1": 0.7467
+        },
+        "dark spots": {
+          "support": 85,
+          "precision": 0.625,
+          "recall": 0.1176,
+          "f1": 0.198
+        },
+        "inflammatory acne": {
+          "support": 152,
+          "precision": 0.6919,
+          "recall": 0.7829,
+          "f1": 0.7346
+        },
+        "non inflammatory acne black heads": {
+          "support": 46,
+          "precision": 0.2951,
+          "recall": 0.3913,
+          "f1": 0.3364
+        },
+        "non inflammatory acne white heads": {
+          "support": 44,
+          "precision": 0.5098,
+          "recall": 0.5909,
+          "f1": 0.5474
+        },
+        "pigmentation": {
+          "support": 89,
+          "precision": 0.4643,
+          "recall": 0.5843,
+          "f1": 0.5174
+        },
+        "pores": {
+          "support": 89,
+          "precision": 0.5984,
+          "recall": 0.8539,
+          "f1": 0.7037
+        },
+        "wrinkles": {
+          "support": 87,
+          "precision": 0.6296,
+          "recall": 0.5862,
+          "f1": 0.6071
+        }
+      }
+    },
+    "test": {
+      "samples": 609,
+      "loss": 1.2955,
+      "accuracy": 0.5255,
+      "macro_f1": 0.4874,
+      "per_class": {
+        "Redness": {
+          "support": 89,
+          "precision": 0.9423,
+          "recall": 0.5506,
+          "f1": 0.695
+        },
+        "dark spots": {
+          "support": 85,
+          "precision": 0.6429,
+          "recall": 0.1059,
+          "f1": 0.1818
+        },
+        "inflammatory acne": {
+          "support": 70,
+          "precision": 0.5055,
+          "recall": 0.6571,
+          "f1": 0.5714
+        },
+        "non inflammatory acne black heads": {
+          "support": 46,
+          "precision": 0.2121,
+          "recall": 0.4565,
+          "f1": 0.2897
+        },
+        "non inflammatory acne white heads": {
+          "support": 46,
+          "precision": 0.3529,
+          "recall": 0.2609,
+          "f1": 0.3
+        },
+        "pigmentation": {
+          "support": 93,
+          "precision": 0.4646,
+          "recall": 0.4946,
+          "f1": 0.4792
+        },
+        "pores": {
+          "support": 92,
+          "precision": 0.5426,
+          "recall": 0.7609,
+          "f1": 0.6335
+        },
+        "wrinkles": {
+          "support": 88,
+          "precision": 0.7363,
+          "recall": 0.7614,
+          "f1": 0.7486
+        }
+      }
+    }
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.6373,
+      "samples": 681,
+      "loss": 1.564,
+      "accuracy": 0.4214,
+      "macro_f1": 0.3756,
+      "per_class": {
+        "0": {
+          "support": 89,
+          "precision": 0.5385,
+          "recall": 0.7079,
+          "f1": 0.6117
+        },
+        "1": {
+          "support": 85,
+          "precision": 0.1923,
+          "recall": 0.1176,
+          "f1": 0.146
+        },
+        "2": {
+          "support": 152,
+          "precision": 0.6716,
+          "recall": 0.2961,
+          "f1": 0.411
+        },
+        "3": {
+          "support": 46,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "4": {
+          "support": 44,
+          "precision": 1.0,
+          "recall": 0.2727,
+          "f1": 0.4286
+        },
+        "5": {
+          "support": 89,
+          "precision": 0.2118,
+          "recall": 0.4831,
+          "f1": 0.2945
+        },
+        "6": {
+          "support": 89,
+          "precision": 0.589,
+          "recall": 0.4831,
+          "f1": 0.5309
+        },
+        "7": {
+          "support": 87,
+          "precision": 0.4522,
+          "recall": 0.8161,
+          "f1": 0.582
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.4044,
+      "samples": 681,
+      "loss": 1.5119,
+      "accuracy": 0.4787,
+      "macro_f1": 0.4077,
+      "per_class": {
+        "0": {
+          "support": 89,
+          "precision": 0.4923,
+          "recall": 0.7191,
+          "f1": 0.5845
+        },
+        "1": {
+          "support": 85,
+          "precision": 0.08,
+          "recall": 0.0235,
+          "f1": 0.0364
+        },
+        "2": {
+          "support": 152,
+          "precision": 0.5706,
+          "recall": 0.6118,
+          "f1": 0.5905
+        },
+        "3": {
+          "support": 46,
+          "precision": 0.5,
+          "recall": 0.1087,
+          "f1": 0.1786
+        },
+        "4": {
+          "support": 44,
+          "precision": 0.75,
+          "recall": 0.2727,
+          "f1": 0.4
+        },
+        "5": {
+          "support": 89,
+          "precision": 0.3023,
+          "recall": 0.2921,
+          "f1": 0.2971
+        },
+        "6": {
+          "support": 89,
+          "precision": 0.6078,
+          "recall": 0.6966,
+          "f1": 0.6492
+        },
+        "7": {
+          "support": 87,
+          "precision": 0.4161,
+          "recall": 0.7126,
+          "f1": 0.5254
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.2912,
+      "samples": 681,
+      "loss": 1.4353,
+      "accuracy": 0.4493,
+      "macro_f1": 0.427,
+      "per_class": {
+        "0": {
+          "support": 89,
+          "precision": 0.6023,
+          "recall": 0.5955,
+          "f1": 0.5989
+        },
+        "1": {
+          "support": 85,
+          "precision": 0.225,
+          "recall": 0.2118,
+          "f1": 0.2182
+        },
+        "2": {
+          "support": 152,
+          "precision": 0.5565,
+          "recall": 0.4211,
+          "f1": 0.4794
+        },
+        "3": {
+          "support": 46,
+          "precision": 0.3333,
+          "recall": 0.0217,
+          "f1": 0.0408
+        },
+        "4": {
+          "support": 44,
+          "precision": 0.525,
+          "recall": 0.4773,
+          "f1": 0.5
+        },
+        "5": {
+          "support": 89,
+          "precision": 0.2444,
+          "recall": 0.618,
+          "f1": 0.3503
+        },
+        "6": {
+          "support": 89,
+          "precision": 0.7101,
+          "recall": 0.5506,
+          "f1": 0.6203
+        },
+        "7": {
+          "support": 87,
+          "precision": 0.7377,
+          "recall": 0.5172,
+          "f1": 0.6081
+        }
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.2094,
+      "samples": 681,
+      "loss": 1.4694,
+      "accuracy": 0.4743,
+      "macro_f1": 0.4567,
+      "per_class": {
+        "0": {
+          "support": 89,
+          "precision": 0.8226,
+          "recall": 0.573,
+          "f1": 0.6755
+        },
+        "1": {
+          "support": 85,
+          "precision": 0.2768,
+          "recall": 0.3647,
+          "f1": 0.3147
+        },
+        "2": {
+          "support": 152,
+          "precision": 0.7129,
+          "recall": 0.4737,
+          "f1": 0.5692
+        },
+        "3": {
+          "support": 46,
+          "precision": 0.2889,
+          "recall": 0.2826,
+          "f1": 0.2857
+        },
+        "4": {
+          "support": 44,
+          "precision": 0.3191,
+          "recall": 0.3409,
+          "f1": 0.3297
+        },
+        "5": {
+          "support": 89,
+          "precision": 0.2982,
+          "recall": 0.573,
+          "f1": 0.3923
+        },
+        "6": {
+          "support": 89,
+          "precision": 0.7179,
+          "recall": 0.3146,
+          "f1": 0.4375
+        },
+        "7": {
+          "support": 87,
+          "precision": 0.5962,
+          "recall": 0.7126,
+          "f1": 0.6492
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.1398,
+      "samples": 681,
+      "loss": 1.8029,
+      "accuracy": 0.4772,
+      "macro_f1": 0.3938,
+      "per_class": {
+        "0": {
+          "support": 89,
+          "precision": 0.9444,
+          "recall": 0.382,
+          "f1": 0.544
+        },
+        "1": {
+          "support": 85,
+          "precision": 0.3125,
+          "recall": 0.1765,
+          "f1": 0.2256
+        },
+        "2": {
+          "support": 152,
+          "precision": 0.5792,
+          "recall": 0.6974,
+          "f1": 0.6328
+        },
+        "3": {
+          "support": 46,
+          "precision": 0.1538,
+          "recall": 0.0435,
+          "f1": 0.0678
+        },
+        "4": {
+          "support": 44,
+          "precision": 0.7059,
+          "recall": 0.2727,
+          "f1": 0.3934
+        },
+        "5": {
+          "support": 89,
+          "precision": 0.6667,
+          "recall": 0.1348,
+          "f1": 0.2243
+        },
+        "6": {
+          "support": 89,
+          "precision": 0.4231,
+          "recall": 0.8652,
+          "f1": 0.5683
+        },
+        "7": {
+          "support": 87,
+          "precision": 0.3641,
+          "recall": 0.7701,
+          "f1": 0.4945
+        }
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.0635,
+      "samples": 681,
+      "loss": 1.1783,
+      "accuracy": 0.5991,
+      "macro_f1": 0.5489,
+      "per_class": {
+        "0": {
+          "support": 89,
+          "precision": 0.918,
+          "recall": 0.6292,
+          "f1": 0.7467
+        },
+        "1": {
+          "support": 85,
+          "precision": 0.625,
+          "recall": 0.1176,
+          "f1": 0.198
+        },
+        "2": {
+          "support": 152,
+          "precision": 0.6919,
+          "recall": 0.7829,
+          "f1": 0.7346
+        },
+        "3": {
+          "support": 46,
+          "precision": 0.2951,
+          "recall": 0.3913,
+          "f1": 0.3364
+        },
+        "4": {
+          "support": 44,
+          "precision": 0.5098,
+          "recall": 0.5909,
+          "f1": 0.5474
+        },
+        "5": {
+          "support": 89,
+          "precision": 0.4643,
+          "recall": 0.5843,
+          "f1": 0.5174
+        },
+        "6": {
+          "support": 89,
+          "precision": 0.5984,
+          "recall": 0.8539,
+          "f1": 0.7037
+        },
+        "7": {
+          "support": 87,
+          "precision": 0.6296,
+          "recall": 0.5862,
+          "f1": 0.6071
+        }
+      }
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.0061,
+      "samples": 681,
+      "loss": 2.8087,
+      "accuracy": 0.3319,
+      "macro_f1": 0.2881,
+      "per_class": {
+        "0": {
+          "support": 89,
+          "precision": 0.1888,
+          "recall": 0.3034,
+          "f1": 0.2328
+        },
+        "1": {
+          "support": 85,
+          "precision": 1.0,
+          "recall": 0.0471,
+          "f1": 0.0899
+        },
+        "2": {
+          "support": 152,
+          "precision": 0.4078,
+          "recall": 0.2763,
+          "f1": 0.3294
+        },
+        "3": {
+          "support": 46,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "4": {
+          "support": 44,
+          "precision": 1.0,
+          "recall": 0.2727,
+          "f1": 0.4286
+        },
+        "5": {
+          "support": 89,
+          "precision": 0.5882,
+          "recall": 0.1124,
+          "f1": 0.1887
+        },
+        "6": {
+          "support": 89,
+          "precision": 0.8136,
+          "recall": 0.5393,
+          "f1": 0.6486
+        },
+        "7": {
+          "support": 87,
+          "precision": 0.2427,
+          "recall": 0.954,
+          "f1": 0.3869
+        }
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.9681,
+      "samples": 681,
+      "loss": 1.3832,
+      "accuracy": 0.5198,
+      "macro_f1": 0.4748,
+      "per_class": {
+        "0": {
+          "support": 89,
+          "precision": 1.0,
+          "recall": 0.3596,
+          "f1": 0.5289
+        },
+        "1": {
+          "support": 85,
+          "precision": 0.4483,
+          "recall": 0.1529,
+          "f1": 0.2281
+        },
+        "2": {
+          "support": 152,
+          "precision": 0.68,
+          "recall": 0.7829,
+          "f1": 0.7278
+        },
+        "3": {
+          "support": 46,
+          "precision": 0.2342,
+          "recall": 0.5652,
+          "f1": 0.3312
+        },
+        "4": {
+          "support": 44,
+          "precision": 0.2597,
+          "recall": 0.4545,
+          "f1": 0.3306
+        },
+        "5": {
+          "support": 89,
+          "precision": 0.4742,
+          "recall": 0.5169,
+          "f1": 0.4946
+        },
+        "6": {
+          "support": 89,
+          "precision": 0.8409,
+          "recall": 0.4157,
+          "f1": 0.5564
+        },
+        "7": {
+          "support": 87,
+          "precision": 0.5259,
+          "recall": 0.7011,
+          "f1": 0.601
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Folder names are image-level categories and are not lesion locations or masks.",
+    "The dataset has no normal class and does not provide independent multi-label condition truth.",
+    "These metrics measure held-out folder-category recognition only, not diagnosis or condition presence.",
+    "Filename grouping cannot guarantee that all near-duplicate source photographs stay together."
+  ],
+  "best_epoch": 6
+}
